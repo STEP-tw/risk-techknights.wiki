@@ -1,4 +1,4 @@
 # User Journey
 
-[[images/userflow/user-journey_1.png]]
-[[images/userflow/user-journey_2.png]]
+[[images/user_journey/user-journey_1.png]]
+[[images/user_journey/user-journey_2.png]]
