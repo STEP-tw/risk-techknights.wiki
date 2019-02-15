@@ -1,6 +1,6 @@
 # Game Flow
 
-[[images/gameflow/gameFlow.png]]
+[[images/gameflow/game_flow.png]]
 
 ## Setup Flow
 
