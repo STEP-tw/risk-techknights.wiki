@@ -91,3 +91,50 @@ The number of extra armies is different for each continent:
   * Australia: 2
 
 These numbers can be different depending on the version of Risk you are playing. To find the exact number of armies, look at the chart in the lower left-hand corner of the game board.
+
+# II. Attacking
+After placing your armies at the beginning of your turn, decide if you wish to attack at this time.
+
+The object of an attack is to capture a territory by defeating all the opposing armies already on it. The battle is fought by a roll of the dice. Study the board for a moment. Do you want to attack?
+
+If you choose not to attack, pass the dice to the player on your left. You may still fortify your position if you wish. If you decide to attack, you must follow these rules:
+
+  * You may only attack a territory that's adjacent (touching) to one of your own, or connected to it by a dashed line. Examples: Greenland may attack the Northwest Territory, Ontario, Quebec, and Iceland. North Africa may attack Egypt, Western Europe, and Brazil. At the western and eastern edges of the board, Alaska is considered adjacent to and may attack, Kamchatka.
+
+  * You must always have at least two armies in the territory you're attacking from.
+
+  * You may continue attacking one territory until you have eliminated all armies on it, or you may shift your attack from one territory to another, attacking each as often as you want and attacking as many territories as you like during one turn.
+
+# To Attack
+
+First, announce both the territory you're attacking and the one you are attacking from. Then roll the dice against the opponent who occupies the opposing territory.
+
+  * Before rolling, both you and your opponent must announce the number of dice you intend to roll, and you both must roll at the same time.
+
+  * You, the attacker, will roll 1, 2 or 3 red dice: You must have at least one more army in your territory than the number of dice you roll.
+
+**Hint:** The more dice you roll, the higher your odds of winning. Yet the more dice you roll, the more armies you may lose, or be required to move into a captured territory.
+
+  * The defender will roll either 1 or 2 white dice: To roll 2 dice, he or she must have at least 2 armies on the territory under attack. Hint: The more dice the defender rolls, the higher his or her odds of winning, but the more armies he or she may lose.
+
+# To Decide A Battle
+Compare the highest die each of you rolled. If yours (the attackers) is higher, the defender loses one army from the territory under attack.
+
+But if the defender's die is higher than yours, you lose one army from the territory you attacked from; put it back in your clear plastic box.
+
+If each of you rolled more than one die, now compare the two next-highest dice and repeat the process.
+
+# III. Fortifying Your Position
+No matter what you have done on your turn, you may end your turn by fortifying your position.
+
+You are not required to win a battle or even to try an attack to do so.
+
+Some players refer to this as the "free move".
+
+To fortify your position, move as many armies as you would like from one (and only one) of your territories into one (and only one) of your adjacent territories.
+
+Remember to move troops towards borders where they can help in an attack and leave at least one army behind.
+
+
+# End of the Game
+The winner is the first player to eliminate every opponent by capturing all 42 territories on the board.
