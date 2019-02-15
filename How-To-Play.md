@@ -15,18 +15,18 @@ iv) 6 players count out 20 infantry each.
 
 * Each turn gets you 3 troop reinforcements. The number of reinforcements can be increased by capturing more territories, controlling continents, and using reference cards.
 
-6. If one territory has been conquered during the turn, take a card from the pile.
+* If one territory has been conquered during the turn, take a card from the pile.
 
-7. Starting from the left, each player occupies one territory until all 42 have been claimed. After all 42 territories have been claimed, each player places one additional army to their territory.
+* Starting from the left, each player occupies one territory until all 42 have been claimed. After all 42 territories have been claimed, each player places one additional army to their territory.
 
-8. Shuffle the pack of cards and place it face down by the side of the board. From the card deck, remove 4 strategy tips cards and leave 3 on the table and put the 4th card under the edge of the game board to mark the value of the next set of trade cards.
+* Shuffle the pack of cards and place it face down by the side of the board. From the card deck, remove 4 strategy tips cards and leave 3 on the table and put the 4th card under the edge of the game board to mark the value of the next set of trade cards.
 
-9. You will always receive at least 3 armies on a turn even if you occupy fewer than 9 territories. At the end of any turn in which you have captured a territory, you will earn one card each.
+* You will always receive at least 3 armies on a turn even if you occupy fewer than 9 territories. At the end of any turn in which you have captured a territory, you will earn one card each.
 
-10. You should collect cards in any of the following combinations:
-i) 3 cards of the same design
-ii) 1 of each 3 designs
-iii) Any two designs plus a Wild card
+* You should collect cards in any of the following combinations:
+  1. 3 cards of the same design
+  2. 1 of each 3 designs
+  3. Any two designs plus a Wild card
 
 These can be traded in for armies in the following combinations:
 First set - 4 armies
@@ -37,10 +37,10 @@ Fifth set - 12 armies
 Sixth set - 15 armies
 After the sixth set, each additional set is worth 5 more armies.
 
-11. If you capture all territories in a continent, you receive reinforcements. You receive 3 armies for Africa, 7 armies for Asia, 2 armies for Australia, 5 armies for Europe, 5 armies for North America and 2 armies for South America.
+* If you capture all territories in a continent, you receive reinforcements. You receive 3 armies for Africa, 7 armies for Asia, 2 armies for Australia, 5 armies for Europe, 5 armies for North America and 2 armies for South America.
 
-12. If you eliminate your opponent, then you get his Risk cards as well.
+* If you eliminate your opponent, then you get his Risk cards as well.
 
-13. If winning gives you 6 or more cards, you must trade in immediately to reduce the number to 4 or fewer cards. But if winning gives you cards less than 6, then you must wait for your turn to trade.
+* If winning gives you 6 or more cards, you must trade in immediately to reduce the number to 4 or fewer cards. But if winning gives you cards less than 6, then you must wait for your turn to trade.
 
-14. When you draw a card from the deck and the total comes to 6, you must wait till your next turn to trade in.
+* When you draw a card from the deck and the total comes to 6, you must wait till your next turn to trade in.
