@@ -1,46 +1,93 @@
-* The game board is a map containing 6 continents divided into 42 countries or territories. Each continent is a different color and contains 4 to 12 territories.
+# Game Board
 
-* An infantry is worth 2 units, a cavalry is worth 5 infantry and artillery is worth 10 infantry or 2 cavalry.
-There are 42 cards in total with a picture of a territory, infantry, cavalry, or artillery and 2 wild cards with pictures of all 3 except territory on them.
+The game board is a map of 6 continents divided into 42 territories.
 
-* As with all board games, one rolling the highest die starts the game.
+Each continent is a different color and exists of 4 to 12 territories.
 
-* Select a color and depending on the number of people, count out the armies.
+The numbers along the bottom (southern) edge of the board indicate the number of armies you will receive for a set of cards you trade in.
 
-For example,
-i) 3 players count out 35 infantry for each.
-ii) 4 players count out 30 infantry each.
-iii) 5 players count out 25 infantry each.
-iv) 6 players count out 20 infantry each.
+# The Armies
+There are six complete sets of armies, each containing three types:
 
-* Each turn gets you 3 troop reinforcements. The number of reinforcements can be increased by capturing more territories, controlling continents, and using reference cards.
+1. Infantry (worth l)
+2. Cavalry (worth 5 Infantry)
+3. Artillery (worth 10 Infantry, or 2 Cavalry)
 
-* If one territory has been conquered during the turn, take a card from the pile.
+Start the game by placing Infantry pieces. Later, you can trade in 5 Infantry for 1 Cavalry, or 2 Cavalry (or 1 Cavalry and 5 Infant## ry) for 1 Artillery.
 
-* Starting from the left, each player occupies one territory until all 42 have been claimed. After all 42 territories have been claimed, each player places one additional army to their territory.
+# Cards
 
-* Shuffle the pack of cards and place it face down by the side of the board. From the card deck, remove 4 strategy tips cards and leave 3 on the table and put the 4th card under the edge of the game board to mark the value of the next set of trade cards.
+* 42 Cards are marked with a territory and a picture of Infantry, Cavalry, or Artillery.
 
-* You will always receive at least 3 armies on a turn even if you occupy fewer than 9 territories. At the end of any turn in which you have captured a territory, you will earn one card each.
+* Two "wild" cards marked with all three pictures, but no territory.
 
-* You should collect cards in any of the following combinations:
-  1. 3 cards of the same design
-  2. 1 of each 3 designs
-  3. Any two designs plus a Wild card
+* 12 Secret Mission cards used only in Secret Mission Risk.
 
-These can be traded in for armies in the following combinations:
-First set - 4 armies
-Second set - 6 armies
-Third set - 8 armies
-Fourth set - 10 armies
-Fifth set - 12 armies
-Sixth set - 15 armies
-After the sixth set, each additional set is worth 5 more armies.
+These cards are only used in the secret mission variation, else you have to remove them.
 
-* If you capture all territories in a continent, you receive reinforcements. You receive 3 armies for Africa, 7 armies for Asia, 2 armies for Australia, 5 armies for Europe, 5 armies for North America and 2 armies for South America.
+# Object of the Game
+To conquer the world by occupying all territories on the board. You need to eliminate all your opponents.
 
-* If you eliminate your opponent, then you get his Risk cards as well.
+# Setup
+1. Select a color and, depending on the number of players, count out the "armies" you'll need to start the game.
 
-* If winning gives you 6 or more cards, you must trade in immediately to reduce the number to 4 or fewer cards. But if winning gives you cards less than 6, then you must wait for your turn to trade.
+   * If 2 are playing, see special instructions.
+   * If 3 are playing, each player counts out 35 Infantry.
+   * If 4 are playing, each player counts out 30 Infantry.
+   * If 5 are playing, each player counts out 25 Infantry.
+   * If 6 are playing, each player counts out 20 Infantry.
 
-* When you draw a card from the deck and the total comes to 6, you must wait till your next turn to trade in.
+1. Roll one die. Whoever rolls the highest number takes one Infantry piece from his or her pile and places it onto any territory on the board, thus claiming that territory.
+
+2. Starting to the left of the first player, in turn, everyone places one army onto any unoccupied territory. Continue until all 42 territories have been claimed.
+
+3. After all 42 territories are claimed, each player in turn places one additional army onto any territory he or she already occupies.
+
+4. Continue in this way until everyone has run out of armies. There is no limit to the number of armies you may place onto a single territory.
+
+5. Shuffle the pack of RISK cards (maybe, remove the Mission cards) and place the cards face down by the side of the board.
+
+This pack forms the draw pile.
+
+6. Whoever placed the first army opens the game.
+
+# Game Play
+On your turn, try to capture territories by defeating your opponents' armies. But be careful: Winning battles will depend on careful planning, quick decisions, and bold moves.
+
+You will have to place your forces wisely, attack at just the right time and fortify your defenses against all enemies.
+
+Note: At any time during the game, you may trade in Infantry pieces for the equivalent in Cavalry or Artillery if you need to, or wish to.
+
+Each of your turns consists of three steps, in this order:
+
+  1. Getting and placing new armies.
+  2. Attacking.
+  3. Fortifying your position.
+
+# I. Placing New Armies
+
+At the beginning of each turn, calculate how many new armies you can add to your territories based on:
+
+* The number of territories you occupy.
+* The value of the continents you control.
+* The value of the matched sets of RISK cards you trade in.
+* The specific territory pictured on a traded-in card.
+
+# Territories
+At the beginning of every turn (including your first), count the number of territories you currently occupy, then divide the total by three (ignore any fraction). The answer is the number of armies you receive. Place the new armies on any territory you already occupy.
+
+Example: 11 territories = 3 armies, 14 territories = 4 armies, 17 territories = 5 armies. You will always receive at least 3 armies on a turn, even if you occupy fewer than 9 territories.
+
+# Continents
+In addition, at the beginning of your turn, you will receive armies for each continent you control. (To control a continent, you must occupy all its territories at the start of your turn).
+
+The number of extra armies is different for each continent:
+
+  * Asia: 7
+  * North America: 5
+  * Europe: 5
+  * Africa: 3
+  * South America: 2
+  * Australia: 2
+
+These numbers can be different depending on the version of Risk you are playing. To find the exact number of armies, look at the chart in the lower left-hand corner of the game board.
