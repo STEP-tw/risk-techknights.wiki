@@ -1,12 +1,11 @@
-Rules
-1. The game board is a map containing 6 continents divided into 42 countries or territories. Each continent is a different color and contains 4 to 12 territories.
+* The game board is a map containing 6 continents divided into 42 countries or territories. Each continent is a different color and contains 4 to 12 territories.
 
-2. An infantry is worth 2 units, a cavalry is worth 5 infantry and artillery is worth 10 infantry or 2 cavalry.
+* An infantry is worth 2 units, a cavalry is worth 5 infantry and artillery is worth 10 infantry or 2 cavalry.
 There are 42 cards in total with a picture of a territory, infantry, cavalry, or artillery and 2 wild cards with pictures of all 3 except territory on them.
 
-3. As with all board games, one rolling the highest die starts the game.
+* As with all board games, one rolling the highest die starts the game.
 
-4. Select a color and depending on the number of people, count out the armies.
+* Select a color and depending on the number of people, count out the armies.
 
 For example,
 i) 3 players count out 35 infantry for each.
@@ -14,7 +13,7 @@ ii) 4 players count out 30 infantry each.
 iii) 5 players count out 25 infantry each.
 iv) 6 players count out 20 infantry each.
 
-5. Each turn gets you 3 troop reinforcements. The number of reinforcements can be increased by capturing more territories, controlling continents, and using reference cards.
+* Each turn gets you 3 troop reinforcements. The number of reinforcements can be increased by capturing more territories, controlling continents, and using reference cards.
 
 6. If one territory has been conquered during the turn, take a card from the pile.
 
