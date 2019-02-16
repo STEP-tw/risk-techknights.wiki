@@ -8,10 +8,10 @@ There are 42 cards in total with a picture of a territory, infantry, cavalry, or
 4. Select a colour and depending on the number of people, count out the armies.
 
 * For example,
- * 3 players count out 35 infantry for each.
- * 4 players count out 30 infantry each.
- * 5 players count out 25 infantry each.
- * 6 players count out 20 infantry each.
+  * 3 players count out 35 infantry for each.
+  * 4 players count out 30 infantry each.
+  * 5 players count out 25 infantry each.
+  * 6 players count out 20 infantry each.
 
 5. Each turn gets you 3 troop reinforcements. The number of reinforcements can be increased by capturing more territories, controlling continents, and using reference cards.
 
