@@ -1,3 +1,3 @@
-Welcome to the risk-techknights wiki!
+### Welcome to the risk-techknights wiki!
 
 [[images/logo/logo.jpeg]]
