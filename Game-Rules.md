@@ -1,4 +1,4 @@
-1. The game board is a map containing 6 continents divided into 42 countries or territories. Each continent is a different colour and contains 4 to 12 territories.
+1. > The game board is a map containing 6 continents divided into 42 countries or territories. Each continent is a different colour and contains 4 to 12 territories.
 
 2. An infantry is worth 2 units, a cavalry is worth 5 infantry and artillery is worth 10 infantry or 2 cavalry.
 There are 42 cards in total with a picture of a territory, infantry, cavalry, or artillery and 2 wild cards with pictures of all 3 except territory on them.
