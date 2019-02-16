@@ -24,17 +24,17 @@ There are 42 cards in total with a picture of a territory, infantry, cavalry, or
 9. You will always receive at least 3 armies on a turn even if you occupy fewer than 9 territories. At the end of any turn in which you have captured a territory, you will earn one card each.
 
 10. You should collect cards in any of the following combinations:
-* 3 cards of the same design
-* 1 of each 3 designs
-* Any two designs plus a Wild card
+  * 3 cards of the same design
+  * 1 of each 3 designs
+  * Any two designs plus a Wild card
 
 These can be traded in for armies in the following combinations:
-First set - 4 armies
-Second set - 6 armies
-Third set - 8 armies
-Fourth set - 10 armies
-Fifth set - 12 armies
-Sixth set - 15 armies
+  * First set - 4 armies
+  * Second set - 6 armies
+  * Third set - 8 armies
+  * Fourth set - 10 armies
+  * Fifth set - 12 armies
+  * Sixth set - 15 armies
 After the sixth set, each additional set is worth 5 more armies.
 
 11. If you capture all territories in a continent, you receive reinforcements. You receive 3 armies for Africa, 7 armies for Asia, 2 armies for Australia, 5 armies for Europe, 5 armies for North America and 2 armies for South America.
